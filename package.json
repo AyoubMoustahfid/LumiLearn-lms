@@ -50,7 +50,7 @@
     "@tabler/icons-react": "^3.34.1",
     "@tanstack/react-table": "^8.21.3",
     "@tiptap/extension-text-align": "^3.0.9",
-    "@tiptap/html": "^3.2.0",
+    "@tiptap/html": "^3.7.1",
     "@tiptap/pm": "^3.0.9",
     "@tiptap/react": "^3.0.9",
     "@tiptap/starter-kit": "^3.0.9",
